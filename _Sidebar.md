@@ -3,7 +3,7 @@
 **Lightspeed**<br/>
 [Get orders by date range](https://github.com/rutgerkirkels/ShopConnectors/wiki/Getting-Lightspeed-orders-by-date-range)
 
-***Magento 1***<br/>
+**Magento 1**<br/>
 [Get orders by date range](https://github.com/rutgerkirkels/ShopConnectors/wiki/Getting-Magento-1-orders-by-date-range)
 
 **Prestashop**<br/>
