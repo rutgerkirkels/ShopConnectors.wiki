@@ -2,6 +2,7 @@ Access to the Lightspeed API is granted by a key and a password.
 
 ```
 <?php
+
 use \rutgerkirkels\ShopConnectors\Entities\Credentials\CredentialsFactory;
 use \rutgerkirkels\ShopConnectors\Connectors\ConnectorFactory;
 use \rutgerkirkels\ShopConnectors\Models\DateRange;
