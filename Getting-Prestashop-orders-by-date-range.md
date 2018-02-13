@@ -1,3 +1,5 @@
+Access to the Prestashop API is granted by a key.
+
 ```
 <?php
 
