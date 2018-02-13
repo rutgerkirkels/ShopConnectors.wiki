@@ -10,7 +10,7 @@ use \rutgerkirkels\ShopConnectors\Models\DateRange;
 // Build the credentials object
 $credentials = CredentialsFactory::build('Shopify')
     ->setKey('<your_key>')
-    ->setPassword('your_password');
+    ->setPassword('<your_password>');
 
 // Build the connector object 
 $connector = ConnectorFactory::build(
