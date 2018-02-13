@@ -8,8 +8,8 @@ use \rutgerkirkels\ShopConnectors\Models\DateRange;
 
 // Build the credentials object
 $credentials = CredentialsFactory::build('Lightspeed')
-    ->setKey('d779b966f54080abc9932a18c876cd85')
-    ->setPassword('c226a8ddbcf2fb915e3f9f39c58ef2ed');
+    ->setKey('<your_key>')
+    ->setPassword('your_password');
 
 // Build the connector object 
 $connector = ConnectorFactory::build(
