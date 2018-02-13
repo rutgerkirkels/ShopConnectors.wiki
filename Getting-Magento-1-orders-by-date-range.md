@@ -12,10 +12,14 @@ $credentials = CredentialsFactory::build('MagentoV1')
     ->setKey('<your_key>')
     ->setPassword('your_password');
 
-$connector = ConnectorFactory::build('MagentoV1', '<MAGENTO_HOSTNAME', $credentials);
+// Build the connector object
+$connector = ConnectorFactory::build('MagentoV1', '<MAGENTO_HOSTNAME>', $credentials);
 
+// Determine the date range
 $dateRange = new DateRange(new DateTime('2018-01-01'), new DateTime('2018-01-03'));
 
+// Retrieve the orders
+$orders = $connector->getOrdersByOrderDate($dateRange);
 
 ?>
 ```
