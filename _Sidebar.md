@@ -15,5 +15,5 @@
 **Shopify**<br/>
 [Get orders by date range](https://github.com/rutgerkirkels/ShopConnectors/wiki/Get-Shopify-orders-by-date-range)
 
-**WooCommerce**
+**WooCommerce**<br/>
 [Get orders by date range](https://github.com/rutgerkirkels/ShopConnectors/wiki/Get-WooCommerce-orders-by-date-range)
